@@ -1,2 +1,3 @@
 # legacy-hardware-repurpose-docs
-Legacy Hardware Repurpose &amp; System Recovery Documentation
+
+[Refer to documentation-id](./documentation-id.md)

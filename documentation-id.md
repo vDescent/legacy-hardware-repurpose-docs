@@ -36,17 +36,23 @@ Pada akhirnya kedua masalah tersebut dapat terselesaikan dengan troubleshooting 
 
 Dari: 
 ![Pemberitahuan Virus](./img/OldPC03.jpeg)
+Gambar: Virus di Win XP
 
 ![Masalah tidak bisa mati dengan baik](./img/OldPC09.jpg)
+Gambar: PC tidak dapat mati dengan baik
 
 ![Masalah terminal (initramfs) Linux Mint](./img/OldPC10.jpg)
+Gambar: Masalah terminal initramfs
 
 ![Masalah superuser pada Linux Lite](./img/OldPC12.jpg)
+Gambar: Masalah booting terminal superuser
 
 ![Hasil dari mencoba 10GB Ram DDR3](./img/OldPC26.jpg)
+Gambar: Hasil mencoba 10GB ram DDR3
 
 Menjadi : 
 ![Test HDD menggunakan badblocks](./img/OldPC27.jpg)
+Gambar: Hasil akhir
 
 
 ### Case
